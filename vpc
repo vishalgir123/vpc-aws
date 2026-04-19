@@ -1,0 +1,49 @@
+A VPC in AWS means Virtual Private Cloud.
+
+✅ Simple Definition (Easy Language)
+
+A VPC (Virtual Private Cloud) is like your own private network inside AWS where you can launch servers, databases, and applications safely.
+
+👉 Think of it like:
+
+Your home WiFi network
+Only you control who can enter and what can connect
+🎯 Interview Answer (Short & Clear)
+
+You can say this in an interview:
+
+“A VPC (Virtual Private Cloud) in AWS is a logically isolated network where we can launch AWS resources like EC2 instances. It allows us to control IP address ranges, subnets, routing, and security settings to securely manage our infrastructure.”
+
+🧠 Key Points to Remember
+It is private and secure
+You control:
+IP address (CIDR block)
+Subnets (public/private)
+Route tables
+Security (Security Groups & NACLs)
+You can connect it to the internet using Internet Gateway
+📦 Real-Life Example
+VPC = Your house
+Subnet = Rooms
+Security Group = Door lock
+Internet Gateway = Main gate to outside world
+💬 Possible Interview Questions & Answers
+
+Q1: Why do we use VPC?
+👉 To create a secure and isolated network for AWS resources.
+
+Q2: What are subnets?
+👉 Smaller networks inside a VPC.
+
+Q3: Difference between public and private subnet?
+
+Public subnet → has internet access
+Private subnet → no direct internet access
+
+If you want, I can also give you:
+✔ 
+Diagram explanation
+✔ 
+Real AWS example
+✔ 
+Advanced interview questions
